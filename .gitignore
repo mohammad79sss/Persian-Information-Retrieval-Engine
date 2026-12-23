@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDEs (PyCharm / VS Code)
+.idea/*
+.vscode/
+
+# OS files (Windows / macOS)
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Large / generated data files
+# (keeps small config & annotation files like qrels*.txt, queries.json, stopwords_fa.txt tracked)
+data/IranDoc_Data.json

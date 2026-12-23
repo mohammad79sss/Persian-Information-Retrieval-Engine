@@ -1,0 +1,12 @@
+[
+  {"query_id": "Q1", "query": "بازیابی اطلاعات", "type": "simple", "relevance_criteria": "اسنادی که مستقیماً به موتورهای جستجو یا بازیابی اطلاعات می‌پردازند."},
+  {"query_id": "Q2", "query": "\"شبکه عصبی\"", "type": "phrase", "relevance_criteria": "اسنادی که دقیقاً عبارت شبکه عصبی در آن‌ها به‌صورت پیوسته بررسی شده است."},
+  {"query_id": "Q3", "query": "داده های کاوی", "type": "zwnj_variant", "relevance_criteria": "اسناد مرتبط با داده‌کاوی یا تحلیل داده‌ها صرف‌نظر از فاصله یا نیم‌فاصله."},
+  {"query_id": "Q4", "query": "داده\u200cهای حجیم", "type": "zwnj_variant", "relevance_criteria": "اسناد مرتبط با کلان‌داده و پردازش داده‌های حجیم."},
+  {"query_id": "Q5", "query": "آموزش ماشین برای پیش بینی", "type": "no_overlap_candidate", "relevance_criteria": "اسناد مرتبط با یادگیری ماشین و مدل‌های پیش‌بینی (واژگان هم‌معنی ولی متفاوت با متن اسناد)."},
+  {"query_id": "Q6", "query": "پردازش زبان طبیعی", "type": "simple", "relevance_criteria": "اسنادی که به تحلیل متن، ترجمه یا پردازش زبان انسانی می‌پردازند."},
+  {"query_id": "Q7", "query": "امنیت شبکه AND رمزنگاری", "type": "boolean_and", "relevance_criteria": "اسنادی که هم امنیت شبکه و هم روش‌های رمزنگاری را پوشش می‌دهند."},
+  {"query_id": "Q8", "query": "هوش مصنوعی NOT رباتیک", "type": "boolean_not", "relevance_criteria": "اسناد هوش مصنوعی که موضوع اصلی آن‌ها رباتیک نیست."},
+  {"query_id": "Q9", "query": "هوش مصنوعی AND وکالت", "type": "boolean_and", "relevance_criteria": "اسنادی درباره نقش هوش مصنوعی در وکالت"},
+  {"query_id": "Q10", "query": "خوشه بندی متون فارسی", "type": "simple", "relevance_criteria": "اسنادی که به دسته‌بندی بدون ناظر یا خوشه‌بندی اسناد فارسی می‌پردازند."}
+]
